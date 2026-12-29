@@ -1,0 +1,42 @@
+SAMPLE HEALTH INSURANCE POLICY
+Document Type: Fictional demonstration document
+Policy Name: SecureHealth Sample Plan
+
+1. POLICY OVERVIEW
+This fictional policy provides health insurance coverage for eligible medical
+expenses, subject to the terms and conditions described in this document.
+
+2. SUM INSURED
+The sample policy has a sum insured of Rs. 5,00,000 per policy year.
+
+3. HOSPITALIZATION COVERAGE
+Eligible hospitalization expenses are covered when hospitalization is for
+more than 24 hours, subject to policy conditions.
+
+4. PRE-HOSPITALIZATION
+Eligible medical expenses incurred up to 30 days before hospitalization
+may be covered.
+
+5. POST-HOSPITALIZATION
+Eligible medical expenses incurred up to 60 days after hospitalization
+may be covered.
+
+6. WAITING PERIOD
+A waiting period of 30 days applies to illnesses, except accidents.
+Pre-existing diseases have a waiting period of 36 months.
+
+7. EXCLUSIONS
+The following are excluded in this sample policy:
+- Cosmetic treatments unless medically necessary under applicable terms.
+- Self-inflicted injuries.
+- Non-medical expenses.
+- Treatments specifically excluded by the policy.
+
+8. CLAIM PROCESS
+The policyholder must submit the required claim documents, including
+hospital bills, medical reports and discharge summaries.
+
+9. IMPORTANT NOTE
+This is a fictional document created exclusively for software development
+and testing. It does not represent an actual insurance policy or provide
+real insurance coverage.
